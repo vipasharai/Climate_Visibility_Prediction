@@ -3,7 +3,7 @@
 A professional End-to-End Machine Learning project developed as part of the MCA (Data Science) curriculum. This system predicts atmospheric visibility based on environmental factors and is deployed using modern cloud-native technologies.
 
 ## 🚀 Live Demo
-The application is currently hosted on **AWS EC2**:
+The application is currently hosted on **Render**:
 🔗 [View Live Project](https://climate-visibility-prediction-1-4vvf.onrender.com)
 
 ## 🛠️ Tech Stack
