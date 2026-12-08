@@ -4,7 +4,7 @@ A professional End-to-End Machine Learning project developed as part of the MCA 
 
 ## 🚀 Live Demo
 The application is currently hosted on **AWS EC2**:
-🔗 [View Live Project](http://13.60.98.133)
+🔗 [View Live Project](https://climate-visibility-prediction-1-4vvf.onrender.com)
 
 ## 🛠️ Tech Stack
 - **Frontend:** HTML5, CSS3, Jinja2
